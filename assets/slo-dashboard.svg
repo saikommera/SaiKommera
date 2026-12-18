@@ -4,7 +4,7 @@
   <!-- Header bar -->
   <rect width="800" height="32" fill="#161b22" rx="12"/>
   <rect width="800" height="16" y="16" fill="#161b22"/>
-  <text x="16" y="21" font-family="monospace" font-size="11" font-weight="bold" fill="#58a6ff">📊  SLO Dashboard  ·  Production  ·  Last 30 days</text>
+  <text x="16" y="21" font-family="monospace" font-size="11" font-weight="bold" fill="#58a6ff">📊  SLO Dashboard  ·  Sample  ·  Last 30 days</text>
   <circle cx="760" cy="16" r="5" fill="#3fb950"><animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/></circle>
   <text x="768" y="20" font-family="monospace" font-size="9" fill="#56d364">LIVE</text>
 

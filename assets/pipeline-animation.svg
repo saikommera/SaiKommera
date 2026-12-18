@@ -94,5 +94,5 @@
 
   <!-- Title -->
   <text x="400" y="18" text-anchor="middle" font-family="monospace" font-size="11" fill="#8b949e">── Zero-Drift CI/CD Pipeline · GitHub Actions → ArgoCD → Amazon EKS ──</text>
-  <text x="400" y="108" text-anchor="middle" font-family="monospace" font-size="10" fill="#484f58">Deployment Frequency: Daily  ·  Lead Time: &lt;30min  ·  MTTR: &lt;1hr  ·  Change Failure Rate: &lt;2%</text>
+  <text x="400" y="108" text-anchor="middle" font-family="monospace" font-size="10" fill="#484f58">Build → Test → Scan (SAST · OPA) → Deploy → ArgoCD sync  ·  Git-driven rollbacks</text>
 </svg>

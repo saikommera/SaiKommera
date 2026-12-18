@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=600&color=58A6FF&center=true&vCenter=true&width=700&height=45&lines=kubectl+get+pods+--all-namespaces+%E2%9C%93;terraform+apply+-auto-approve+%E2%9C%93;helm+upgrade+--atomic+--wait+%E2%9C%93;argocd+app+sync+production+%E2%9C%93;Zero-drift+deployments+every+day+%F0%9F%9A%80;SLO+99.97%25+%C2%B7+MTTR+47min+%C2%B7+DORA+Elite+%F0%9F%8F%86)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=600&color=58A6FF&center=true&vCenter=true&width=700&height=45&lines=kubectl+get+pods+--all-namespaces+%E2%9C%93;terraform+apply+-auto-approve+%E2%9C%93;helm+upgrade+--atomic+--wait+%E2%9C%93;argocd+app+sync+production+%E2%9C%93;Zero-drift+deployments+every+day+%F0%9F%9A%80;SLOs+%C2%B7+Error+budgets+%C2%B7+Blameless+RCAs+%F0%9F%93%88)](https://git.io/typing-svg)
 
 <br/>
 <a href="mailto:saibabji1@gmail.com"><img src="https://img.shields.io/badge/Gmail-saibabji1%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -37,24 +37,24 @@
 
 ```yaml
 name: Sai Babji Kommera
-title: Senior DevOps / SRE · Platform Engineer · Cloud Engineer
-location: Dallas-Fort Worth, TX (Relocating) | Remote-friendly
-experience: 5+ years
-current_role: DevOps Developer @ Entra Solutions Inc.
-previous:
-  - DevOps / SRE @ Deloitte (Fortune 500 financial-services clients)
-  - Software Engineer – DevOps/Platform @ DXC Technology
-education: M.S. Computer & Information Science — Univ. of Arkansas (STEM)
-work_authorization: STEM OPT through June 2028 | No sponsorship required
+title: DevOps / Site Reliability Engineer · Observability · Platform · Cloud
+location: Andhra Pradesh, India (from Jan 2027) | Open to Remote, Hyderabad, Chennai, Bengaluru, Pune
+experience: 4+ years
+available_from: End of January 2027
+experience_history:
+  - DevOps Developer @ Entra Solutions Inc. (USA, remote) · May 2026 – Oct 2026
+  - DevOps / SRE @ Rediantt LLC (USA, remote) · Jun 2025 – Apr 2026
+  - Software Engineer – Observability / APM @ DXC Technology, Bengaluru · Jul 2020 – Jul 2023
+education: M.S. Computer & Information Science — Univ. of Arkansas at Little Rock (STEM, 2025)
 focus_areas:
-  - Internal Developer Platforms (IDP) + Golden Paths
+  - Observability & APM: Dynatrace · Datadog · Prometheus · Grafana · OpenTelemetry
   - Kubernetes / EKS + GitOps (ArgoCD) — Blue/Green · Canary
-  - Infrastructure as Code (Terraform multi-account, OPA policy-as-code)
-  - SRE: SLOs · SLIs · Error Budgets · DORA Metrics · Chaos Engineering
-  - DevSecOps shift-left (SAST · SCA · Trivy · OPA · HashiCorp Vault)
-  - FinOps · Cost Optimization · Right-sizing · Savings Plans
-currently_targeting: Senior DevOps | SRE | Platform | Cloud Engineer roles
-open_to: DFW (on-site/hybrid) · Remote (anywhere in US) · Relocation
+  - Infrastructure as Code (Terraform, CloudFormation, Ansible) + OPA policy-as-code
+  - SRE: SLOs · SLIs · Error Budgets · Incident Response · RCA
+  - DevSecOps (SAST · secret scanning · OPA · Vault · GuardDuty)
+  - Cloud cost optimization · Right-sizing · Savings Plans
+currently_targeting: DevOps | SRE | Observability | Platform | Cloud Engineer roles in India
+open_to: Remote · Hyderabad · Chennai · Bengaluru · Pune · Shifts & on-call · Contract roles
 ```
 
 ---
@@ -239,16 +239,14 @@ open_to: DFW (on-site/hybrid) · Remote (anywhere in US) · Relocation
 
 <div align="center">
 
-**Actively targeting Senior DevOps · SRE · Platform · Cloud Engineer roles**
-**Dallas-Fort Worth, TX · Remote · Open to relocation anywhere in the US**
+**Actively targeting DevOps · SRE · Observability · Platform · Cloud Engineer roles in India**
+**Remote · Hyderabad · Chennai · Bengaluru · Pune · Available from end of January 2027**
 
 | | |
 |---|---|
 | 📧 Email | saibabji1@gmail.com |
 | 💼 LinkedIn | [linkedin.com/in/sai-babji-kommera-a3b953396](https://www.linkedin.com/in/sai-babji-kommera-a3b953396/) |
-| 📞 Phone | (501) 613-2263 |
-
-✅ **STEM OPT through June 2028 · No employer sponsorship required**
+| 📞 Phone | +91 94407 46729 |
 
 </div>
 

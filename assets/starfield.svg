@@ -62,5 +62,5 @@
   <!-- Center glow text -->
   <text x="400" y="90" text-anchor="middle"
     font-family="monospace" font-size="22" font-weight="bold"
-    fill="#e6edf3" opacity="0.08">SENIOR  DEVOPS  /  SRE  ENGINEER</text>
+    fill="#e6edf3" opacity="0.08">DEVOPS  /  SRE  ENGINEER</text>
 </svg>

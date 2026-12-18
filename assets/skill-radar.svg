@@ -73,5 +73,5 @@
   <circle cx="200" cy="200" r="4" fill="#58a6ff"/>
 
   <!-- Title -->
-  <text x="200" y="393" text-anchor="middle" font-family="monospace" font-size="10" fill="#484f58">Skill Proficiency Radar · Senior DevOps / SRE Engineer</text>
+  <text x="200" y="393" text-anchor="middle" font-family="monospace" font-size="10" fill="#484f58">Skill Proficiency Radar · DevOps / SRE Engineer</text>
 </svg>
